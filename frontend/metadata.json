@@ -1,0 +1,6 @@
+{
+  "name": "Basketo",
+  "description": "Shop Fashion, Electronics, Home & Kitchen, Beauty, Sports, Footwear and Fresh Groceries on Basketo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

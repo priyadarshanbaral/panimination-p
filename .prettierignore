@@ -1,0 +1,8 @@
+node_modules
+dist
+.output
+.vercel
+.vinxi
+.nitro
+.tanstack
+frontend/src/routeTree.gen.ts
